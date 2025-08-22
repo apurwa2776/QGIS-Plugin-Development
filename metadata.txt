@@ -1,0 +1,9 @@
+[general]
+name=CriticalityPlugin
+qgisMinimumVersion=3.34
+description=Plugin for Criticality Analysis
+version=0.1
+author=Apurwa Chaurasia
+email=apurwa2776@gmail.com
+category=Plugins
+about=A starter plugin for testing Criticality analysis in QGIS
